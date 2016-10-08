@@ -12,7 +12,8 @@ Optional fields:
 - trash_items: items you would like to be discarded to prevent your bag from being filled with things you don't want/need
 
 Example config:
-`{
+```javascript
+{
 	"username": "username/email address",
 	"password": "password",
 	"provider": "google",
@@ -26,4 +27,5 @@ Example config:
 		"Revive",
 		"Razz Berry"
 	]
-}`
+}
+```
