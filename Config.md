@@ -1,17 +1,16 @@
-Config files are to be stored in the ./configs/ directory. The format for a config file is as follows:
+Config files are to be stored in the `./configs` directory. The format for a config file is as follows:
 
-Required fields:
-- username: the username for your account
-- password: the password for your account
-- provider: google or ptc
+### Required fields:
+- `username`: the username for your account
+- `password`: the password for your account
+- `provider`: google or ptc
 
-Optional fields:
-- allow_scrap: allows the bot to transfer Pokemon for candy
-- start_point: the GPS coordinates from which to start. In the format:
--- latitude, longitude, label (optional)
-- trash_items: items you would like to be discarded to prevent your bag from being filled with things you don't want/need
+### Optional fields:
+- `allow_scrap`: allows the bot to transfer Pokemon for candy
+- `start_point`: the GPS coordinates from which to start. In the format: `[latitude, longitude, optional label]`
+- `trash_items`: items you would like to be discarded to prevent your bag from being filled with things you don't want/need
 
-Example config:
+### Example config:
 ```javascript
 {
 	"username": "username/email address",
