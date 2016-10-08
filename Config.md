@@ -12,18 +12,18 @@ Optional fields:
 - trash_items: items you would like to be discarded to prevent your bag from being filled with things you don't want/need
 
 Example config:
-	{
-		"username": "username/email address",
-		"password": "password",
-		"provider": "google",
-		"allow_scrap": true,
-		"start_point": [40.783893, -73.966074, "Central Park"],
-		"trash_items": [
-			"Potion",
-			"Super Potion",
-			"Hyper Potion",
-			"Max Potion",
-			"Revive",
-			"Razz Berry"
-		]
-	}
+`{
+	"username": "username/email address",
+	"password": "password",
+	"provider": "google",
+	"allow_scrap": true,
+	"start_point": [40.783893, -73.966074, "Central Park"],
+	"trash_items": [
+		"Potion",
+		"Super Potion",
+		"Hyper Potion",
+		"Max Potion",
+		"Revive",
+		"Razz Berry"
+	]
+}`
